@@ -1,0 +1,23 @@
+# generated
+output/
+test_output/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Kokoro model files (auto-downloaded on first run, ~340 MB)
+models/
+
+# secrets & local
+.env
+.idea/
+.vscode/
+.DS_Store
+
+# media (except the README assets)
+*.wav
+*.mp4
+*.png
+*.jpg
+!assets/**
